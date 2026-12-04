@@ -1,4 +1,6 @@
 //Teste de unidade
+//t.Run() é o describe
+//t.Run("Retangulo", func(t *testing.T){}))
 
 package enderecos
 
